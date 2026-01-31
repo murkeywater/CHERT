@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - ResumeBuilder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-file-alt"></i> Публичное резюме</h1>
+            <p class="tagline">Создано в ResumeBuilder</p>
+        </header>
+        
+        <main>
+            <div class="resume-container" id="resumeContainer">
+                <!-- Резюме загрузится сюда -->
+                <div class="loading">
+                    <i class="fas fa-spinner fa-spin"></i> Загрузка резюме...
+                </div>
+            </div>
+            
+            <div class="view-actions">
+                <a href="/" class="btn primary">
+                    <i class="fas fa-plus"></i> Создать свое резюме
+                </a>
+                <button class="btn secondary" id="printBtn">
+                    <i class="fas fa-print"></i> Печать
+                </button>
+                <button class="btn" id="shareBtn">
+                    <i class="fas fa-share-alt"></i> Поделиться
+                </button>
+            </div>
+            
+            <div class="stats" id="stats">
+                <!-- Статистика загрузится сюда -->
+            </div>
+        </main>
+        
+        <footer>
+            <p>ResumeBuilder &copy; 2024 | <a href="/">Создать резюме</a></p>
+        </footer>
+    </div>
+    
+    <script src="view.js"></script>
+</body>
+</html>
